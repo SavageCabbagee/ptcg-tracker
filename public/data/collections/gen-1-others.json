@@ -354,5 +354,89 @@
     "language": "JP",
     "imageUrl": "https://tcgplayer-cdn.tcgplayer.com/product/575756_in_1000x1000.jpg",
     "notes": "Holo. Japanese Team Rocket expansion."
+  },
+  {
+    "id": "4f420b9c-7c69-4468-8076-bff800807f95",
+    "name": "Magmar ex",
+    "set": "Torchic Constructed Starter Deck",
+    "pokedexNumber": 126,
+    "number": "001/019",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/f5/be/6b/f5be6b23b911ada76c34bfc112cc7df1afc24300251f4d728b416f2aa028a42c.webp",
+    "notes": ""
+  },
+  {
+    "id": "055fccd6-e7fa-4d7e-a285-7ee1ad40e382",
+    "name": "Fieldworker",
+    "set": "Mirage Forest",
+    "pokedexNumber": null,
+    "number": "080/086",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/31/36/41/3136414513a7b4441d7f7a54e8ec7fe2ea1a8f144bbcc67c43a548dfc3b870fd.webp",
+    "notes": ""
+  },
+  {
+    "id": "e48cb369-5eff-4e05-9ba7-d0a37d5ae07c",
+    "name": "Omastar",
+    "set": "Mirage Forest",
+    "pokedexNumber": 139,
+    "number": "024/086",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/2c/ab/41/2cab414b659c9d63bf6d7b12f8ac3ac56b32c41b40f5549a767ad884317ba69b.webp",
+    "notes": ""
+  },
+  {
+    "id": "7df851a4-712c-4378-b665-6c5410e54ab3",
+    "name": "Aerodactyl",
+    "set": "Advent of Arceus (DPt4)",
+    "pokedexNumber": 142,
+    "number": "051/090",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/c3/6a/fe/c36afedfc2d04f93882e607fe0b4e579163130b3b4c256d963a920f7e53d1366.webp",
+    "notes": ""
+  },
+  {
+    "id": "63424e28-7859-4418-b19f-942902b28155",
+    "name": "Rhyhorn",
+    "set": "Beat of the Frontier (DPt3)",
+    "pokedexNumber": 111,
+    "number": "056/100",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/21/c0/43/21c04325c6d72a6cb96cedbde35c56b2c6eb0a4a819e6b4719fd69aebd7e1798.webp",
+    "notes": ""
+  },
+  {
+    "id": "53006ee2-1031-4ba8-94d6-76cb70ce708b",
+    "name": "Nidoking",
+    "set": "Shining Darkness (DP3)",
+    "pokedexNumber": 34,
+    "number": "056",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/1d/59/5f/1d595f3d79dfbc5776b2613d6408d61082f6edd66db90496e9aceb3b4978b67c.webp",
+    "notes": ""
+  },
+  {
+    "id": "b855a1c6-ce8a-4554-8fd8-0844e7fcad73",
+    "name": "Nidoking",
+    "set": "Thunder Knuckle (BW8-Brn)",
+    "pokedexNumber": 34,
+    "number": "028/051",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/f8/47/a6/f847a64af84c6e51058831ef767a190430dcac7b7a36a1c26b5582bf2ee326be.jpg",
+    "notes": ""
   }
 ]

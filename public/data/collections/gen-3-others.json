@@ -1282,7 +1282,7 @@
     "set": "Miracle of the Desert",
     "pokedexNumber": 346,
     "number": "010/053",
-    "count": 1,
+    "count": 2,
     "arrivingCount": 0,
     "language": "JP",
     "imageUrl": "https://assets.pkmn.gg/fit-in/600x836/filters:format(webp)/images/cards/adv2_jp/adv2_jp-010.png?signature=bb9fa5a2aad4a0df814141b6743c3866553ee8b4545ceaee92a0572d9cfd053f",
@@ -1883,5 +1883,65 @@
     "imageUrl": "https://static.tcgcollector.com/content/images/48/45/6d/48456dcbf7788ef52341f7a21ca00ee53fcb3eab4927ef41ae3b67a32deb1a03.jpg",
     "notes": "",
     "subgroupId": "adv-promos"
+  },
+  {
+    "id": "b62a2d1d-6d10-49d6-ad02-b26e2c24a22f",
+    "name": "Carvanha",
+    "set": "Scarlet & Violet Promos (SV-P)",
+    "pokedexNumber": 318,
+    "number": "090/SV-P",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/1d/f0/40/1df0403cea1ead92352e4b9cd1cd76664a7e3552168b8164193f427027d2bcab.jpg",
+    "notes": ""
+  },
+  {
+    "id": "dfce4e69-0db9-4b8b-853a-3fe9d8c22bb5",
+    "name": "Chimecho",
+    "set": "Psychic Quick Construction Pack",
+    "pokedexNumber": 358,
+    "number": "007/015",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/cf/41/c1/cf41c100c9b134404c1f26ae64198b0df74d7cd6cf23b63ed252a730dcb96da7.webp",
+    "notes": ""
+  },
+  {
+    "id": "795f3e70-cff5-4609-a27a-d7b7e4598169",
+    "name": "Treecko",
+    "set": "EX Emerald",
+    "pokedexNumber": 252,
+    "number": "70/106",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "EN",
+    "imageUrl": "https://static.tcgcollector.com/content/images/99/79/e2/9979e2142d86bde539249e641931d8575d76c1047e491f3c3fcb3629f9928c2e.jpg",
+    "notes": ""
+  },
+  {
+    "id": "b5f80663-6a42-4119-8e5e-f82e06813f2b",
+    "name": "Torkoal",
+    "set": "Mirage Forest",
+    "pokedexNumber": 324,
+    "number": "019/086",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/e4/7e/21/e47e21fb036931c979c567ecd48abd114fb21726755d4541cbdfb297a5a79878.webp",
+    "notes": ""
+  },
+  {
+    "id": "89be4ae2-cc0d-4da2-9bbe-dea7f2756d45",
+    "name": "Clamperl",
+    "set": "Mirage Forest",
+    "pokedexNumber": 366,
+    "number": "030/086",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/e9/fb/73/e9fb7300bedee1763ff4b3d7055c32fe185b7564d392c7ad1c4e8f4fbc7a7d44.webp",
+    "notes": ""
   }
 ]

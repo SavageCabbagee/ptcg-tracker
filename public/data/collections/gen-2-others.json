@@ -142,5 +142,29 @@
     "language": "JP",
     "imageUrl": "https://images.scrydex.com/pokemon/pcg6_ja-74/large",
     "notes": ""
+  },
+  {
+    "id": "21073963-8f81-4fe8-9c09-219a863503cc",
+    "name": "Chikorita",
+    "set": "PCG Promos",
+    "pokedexNumber": 152,
+    "number": "028/PCG-P",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://storage.googleapis.com/images.pricecharting.com/3laoh7nc45j2ptqk/1600.jpg",
+    "notes": ""
+  },
+  {
+    "id": "191da479-6222-4bb9-89d4-9b81c67cbb16",
+    "name": "Cyndaquil",
+    "set": "Secret of the Lakes (DP2)",
+    "pokedexNumber": 155,
+    "number": "024",
+    "count": 1,
+    "arrivingCount": 0,
+    "language": "JP",
+    "imageUrl": "https://static.tcgcollector.com/content/images/99/6e/74/996e749d53871b334cc5897a4272c7009442d09e2f4a6b6154b5a05f08a509c7.webp",
+    "notes": ""
   }
 ]
